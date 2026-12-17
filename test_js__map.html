@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", () =>{
+            for (let outer = 1; outer <= 15; outer++){
+                console.log(outer.toString());
+                document.writeln("Row: " + outer.toString() + "<br>");
+
+                for (let inner = 1; inner <= 20; inner++){
+                    console.log(inner.toString());
+                    document.writeln("<img src='slices_practice/images/" + outer + "/" + inner + ".jpg' alt='map image segment'>");
+                }  
+            }
+        })
+    </script>
+</head>
+<body>
+    
+
+</body>
+</html>
